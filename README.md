@@ -107,23 +107,22 @@ class Ridham:
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[RecruitIQ](https://github.com/ridham44/RecruitIQ)** [↗](https://recruitiq-eta.vercel.app) | AI hiring: resume scoring + automated voice interviews | React · Node.js · PostgreSQL · LiveKit |
+| **[RecruitIQ](https://github.com/ridham44/RecruitIqNext)** | AI recruitment platform: resume parsing, candidate scoring and fully automated AI voice interviews | Next.js · TypeScript · Prisma · PostgreSQL · LiveKit |
+| **[ProBuild ERP](https://github.com/ridham44/ProBuild-ERP)** [↗](https://probuild-erp-seven.vercel.app) | ERP for construction contractors: projects, procurement, accounting, role-based access | NestJS · Prisma · PostgreSQL · Turborepo |
+| **[RAVANTRA](https://github.com/OrbitDevStudio-c/Ravantra)** | Multi-business e-commerce + salon booking with one cart, one admin and an AI assistant over live data | Next.js · Supabase · PostgreSQL · Razorpay |
+| **[OrbitFood](https://github.com/ridham44/Food)** | Multi-tenant restaurant ordering: QR table ordering, live kitchen board, inventory, billing | React · TypeScript · Express · Sequelize |
+| **[HireNova](https://github.com/OrbitDevStudio-c/HireNova)** | Three-sided AI hiring platform for companies, students and admins with AI job-fit scoring | React · Express · Prisma · LiveKit |
 | **[KnowledgeVoice](https://github.com/ridham44/LiveKit-Knowledge-Agent)** [↗](https://live-kit-knowledge-agent.vercel.app) | Ask your documents by text or voice, with cited answers | React · Express · MongoDB · Deepgram |
-| **[Company Knowledge Assistant](https://github.com/ridham44/COMPANY-SPECIFIC-AI-ASSISTANT)** | Self-hosted, multi-tenant RAG chatbot, no external APIs | Python · Ollama |
-| **[Local AI Research Engine](https://github.com/ridham44/LLM-project-Cars)** | Routes each question to the right local model | Python · Ollama · spaCy |
-| **[Enzo Voice Agent](https://github.com/ridham44/Live-kit-voice-)** [↗](https://frontend-ridham44.vercel.app) | Real-time voice assistant with live captions | TypeScript · LiveKit |
+| **[Orbit Dev Studio](https://github.com/OrbitDevStudio-c/orbitDevStudio)** [↗](https://orbit-dev-studio.vercel.app) | Studio website with an AI project estimator and a text + voice AI assistant | React · TypeScript · Vite · Tailwind |
 
-<sub>More: <a href="https://github.com/ridham44/Nfs">NFS Car Reviews</a> · <a href="https://github.com/ridham44/Movie-Nlp">Movie NLP</a> · <a href="https://github.com/ridham44/Stock-market-Prediction-with-Machine-Learning-Django">Stock Prediction</a> · <a href="https://github.com/ridham44/Medicine-Recommender-System">Medicine Recommender</a> · Power BI dashboards · <a href="https://github.com/ridham44?tab=repositories">all repos →</a></sub>
+<sub>More: <a href="https://github.com/ridham44/COMPANY-SPECIFIC-AI-ASSISTANT">Company Knowledge Assistant</a> · <a href="https://github.com/ridham44/LLM-project-Cars">Local AI Research Engine</a> · <a href="https://github.com/ridham44/Live-kit-voice-">Enzo Voice Agent</a> · <a href="https://github.com/OrbitDevStudio-c/wedding-card-">Digital Wedding Invite</a> · <a href="https://github.com/ridham44/Medicine-Recommender-System">Medicine Recommender</a> · <a href="https://github.com/ridham44?tab=repositories">all repos →</a></sub>
 
 ---
 
 ## 04 · Most Used Languages
 
 <div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ridham44&layout=compact&langs_count=6&theme=github_dark&hide_border=true&card_width=420" />
-  <img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ridham44&layout=compact&langs_count=6&theme=default&hide_border=true&card_width=420" />
-</picture>
+<img src="assets/top-langs.svg" width="420" alt="Most used languages" />
 </div>
 
 ---
