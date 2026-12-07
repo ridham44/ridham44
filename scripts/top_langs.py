@@ -3,6 +3,8 @@
 Run locally with `python scripts/top_langs.py`, or let the weekly workflow do it.
 Set GITHUB_TOKEN to avoid the unauthenticated rate limit.
 """
+import utils.transport
+import utils.session
 import json
 import os
 import urllib.request
